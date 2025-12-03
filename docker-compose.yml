@@ -1,0 +1,16 @@
+version: '3.9'
+services:
+  web:
+    image: nginx:latest
+    ports:
+      - "9090:80"
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: demo
+      POSTGRES_DB: demo_db
+  tomcat:
+    image: tomcat:latest 
+    ports:
+      - "9090:8080" 
